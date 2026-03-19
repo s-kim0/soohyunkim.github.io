@@ -1,0 +1,57 @@
+---
+title: "Changes in Health Care Utilization and Low-Value Service Use After Risk-Based Contract Adoption in Medicare Advantage"
+format: html
+---
+
+# Overview
+
+This study evaluated whether transitioning to risk-based payment contracts in Medicare Advantage was associated with changes in healthcare utilization and low-value service use.
+
+👉 [View publication](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2840723)
+
+---
+
+# Key Approach
+
+- Data: Medicare Advantage claims (2015–2021)
+- Design: Difference-in-Differences
+- Comparison:
+  - FFS → upside-only risk  
+  - Upside-only → 2-sided risk  
+
+---
+
+# Key Findings
+
+- Upside-only risk contracts were associated with:
+  - modest reductions in emergency department visits  
+  - modest reductions in cardiovascular stress testing  
+
+- After accounting for pre-existing trends:
+  - most effects were not consistent  
+  - 2-sided risk contracts showed no clear impact  
+
+- No meaningful changes in:
+  - overall utilization  
+  - low-value care  
+
+---
+
+# Figure
+
+![](swithcers_main figure.png)
+
+---
+
+# My Contribution
+
+- Built analytic datasets from claims data (SAS(proc sql, macros), R)  
+- Conducted statistical analyses (DiD models)  
+- Created tables and figures for the manuscript  
+
+---
+
+# Takeaway
+
+Risk-based payment contracts in Medicare Advantage were not consistently associated with changes in utilization or low-value care, highlighting limitations in current contract design.
+

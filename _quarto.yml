@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Soohyun Kim"
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+    
+    right:
+      - text: GitHub
+        href: https://github.com/s-kim0
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/soohyun-kim-1a2890214
+format:
+  html:
+    theme: Flatly
+    css: styles.css
+    toc: true
+
+
+

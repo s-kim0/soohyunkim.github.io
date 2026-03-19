@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Changes in Health Care Utilization and Low-Value Service Use After Risk-Based Contract Adoption in Medicare Advantage\nEvaluated risk-based payment models in Medicare Advantage.\nR SAS\nView Project View Publication\n\n\n\n\nPrior Authorization for Physician-Administered Drugs:Utilization Changes in Excess of Authorization Denials\nShort description.\nR SAS\nView Project"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Hi, I’m Soohyun Kim\nHealthcare Data Analyst | Causal Inference | Medicare\nStatistical Analyst with 3+ years of experience working with large-scale healthcare data, including Traditional Medicare and Medicare Advantage claims, and enrollment datasets.\nMy work focuses on evaluating healthcare policies and utilization patterns using quasi-experimental methods and building reproducible data pipelines.\n\n\nAbout Me\nI specialize in:\n\nHealthcare analytics and policy evaluation\n\nDifference-in-Differences and event study designs\n\nLarge-scale claims data analysis\n\nReproducible workflows in R, SAS, SQL, and Python\n\nI enjoy working on real-world data problems where rigorous analysis can inform decision-making and improve healthcare systems.\n\n\n\nTechnical Skills\nProgramming\n\nR\n\nSAS\n\nSQL\n\nPython\n\nTools\n\nQuarto / R Markdown\nGitHub\nVS Code\n\nMethods\n\nDifference-in-Differences\nEvent study analysis\n\nRegression modeling\n\n\n\n\nContact\n\nGitHub\nLinkedIn"
+  },
+  {
+    "objectID": "projects/switchers_study.html",
+    "href": "projects/switchers_study.html",
+    "title": "Changes in Health Care Utilization and Low-Value Service Use After Risk-Based Contract Adoption in Medicare Advantage",
+    "section": "",
+    "text": "Overview\nThis study evaluated whether transitioning to risk-based payment contracts in Medicare Advantage was associated with changes in healthcare utilization and low-value service use.\n👉 View publication\n\n\n\nKey Approach\n\nData: Medicare Advantage claims (2015–2021)\nDesign: Difference-in-Differences\nComparison:\n\nFFS → upside-only risk\n\nUpside-only → 2-sided risk\n\n\n\n\n\nKey Findings\n\nUpside-only risk contracts were associated with:\n\nmodest reductions in emergency department visits\n\nmodest reductions in cardiovascular stress testing\n\nAfter accounting for pre-existing trends:\n\nmost effects were not consistent\n\n2-sided risk contracts showed no clear impact\n\nNo meaningful changes in:\n\noverall utilization\n\nlow-value care\n\n\n\n\n\nFigure\n\n\n\n\nMy Contribution\n\nBuilt analytic datasets from claims data (SAS(proc sql, macros), R)\n\nConducted statistical analyses (DiD models)\n\nCreated tables and figures for the manuscript\n\n\n\n\nTakeaway\nRisk-based payment contracts in Medicare Advantage were not consistently associated with changes in utilization or low-value care, highlighting limitations in current contract design."
+  }
+]

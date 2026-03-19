@@ -1,0 +1,35 @@
+---
+title: "Projects"
+---
+
+::: {.grid}
+::: {.g-col-12}
+
+::: {.project-card .card-blue}
+
+### Changes in Health Care Utilization and Low-Value Service Use After Risk-Based Contract Adoption in Medicare Advantage
+
+Evaluated risk-based payment models in Medicare Advantage.
+
+`R` `SAS`
+
+[View Project](projects/switchers_study.qmd)
+[View Publication](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2840723)
+
+:::
+:::
+
+::: {.g-col-12}
+
+::: {.project-card .card-green}
+
+### Prior Authorization for Physician-Administered Drugs:Utilization Changes in Excess of Authorization Denials
+
+Short description.
+
+`R` `SAS`
+
+[View Project](projects/pa_aetna.qmd)
+
+:::
+:::

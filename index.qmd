@@ -1,0 +1,51 @@
+---
+title: "Home"
+---
+
+# Hi, I'm Soohyun Kim
+**Healthcare Data Analyst | Causal Inference | Medicare**
+
+Statistical Analyst with 3+ years of experience working with large-scale healthcare data, including Traditional Medicare and Medicare Advantage claims, and enrollment datasets.
+
+My work focuses on evaluating healthcare policies and utilization patterns using quasi-experimental methods and building reproducible data pipelines.
+
+# About Me
+
+I specialize in:
+
+- Healthcare analytics and policy evaluation  
+- Difference-in-Differences and event study designs  
+- Large-scale claims data analysis  
+- Reproducible workflows in R, SAS, SQL, and Python  
+
+I enjoy working on real-world data problems where rigorous analysis can inform decision-making and improve healthcare systems.
+
+---
+
+# Technical Skills
+
+**Programming**
+
+- R  
+- SAS  
+- SQL  
+- Python  
+
+**Tools**
+
+- Quarto / R Markdown
+- GitHub
+- VS Code
+
+**Methods**
+
+- Difference-in-Differences 
+- Event study analysis  
+- Regression modeling 
+
+---
+
+# Contact
+
+- [GitHub](https://github.com/s-kim0)
+- [LinkedIn](https://www.linkedin.com/in/soohyun-kim-1a2890214)

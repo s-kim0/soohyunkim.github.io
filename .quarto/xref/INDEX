@@ -1,0 +1,17 @@
+{
+  "about.qmd": {
+    "about.html": "4ce85505"
+  },
+  "index.qmd": {
+    "index.html": "7891cbd7"
+  },
+  "projects/switchers_study.qmd": {
+    "switchers_study.html": "1dea510b"
+  },
+  "projects.qmd": {
+    "projects.html": "8e3cd772"
+  },
+  "projects/pa_aetna.qmd": {
+    "pa_aetna.html": "e51be889"
+  }
+}
